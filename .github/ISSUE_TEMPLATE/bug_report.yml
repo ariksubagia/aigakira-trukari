@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a problem with Trukari Companion, the game plugin, or the website.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Companion App / Daemon
+        - Game Plugin (ETS2 / ATS)
+        - Website (trukari.gg)
+        - Installer / Updater
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 10 / 11
+        - Linux (Native)
+        - Linux (Proton)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Trukari Version
+      placeholder: "e.g. 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce.
+    validations:
+      required: true
