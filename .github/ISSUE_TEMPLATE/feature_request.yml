@@ -1,11 +1,53 @@
-name: Feature Request
-description: Suggest an improvement or new feature for Trukari.
+name: Feature request
+description: Suggest an improvement or a new feature for Trukari. / Usulkan perbaikan atau fitur baru untuk Trukari.
+title: "[Feature] "
 labels: ["enhancement"]
 body:
-  - type: textarea
-    id: summary
+  - type: markdown
     attributes:
-      label: Feature description
-      description: What problem does this solve, and how should it work?
+      value: |
+        Trukari is free forever and never pay-to-win. Suggestions that keep Kariz earned only by driving and avoid gameplay advantages are the best fit.
+        Trukari gratis selamanya dan tidak pernah pay-to-win. Saran yang menjaga Kariz hanya didapat dari mengemudi dan tanpa keuntungan bermain paling cocok.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Bagian
+      options:
+        - Companion App / Daemon
+        - Game Plugin (ETS2 / ATS)
+        - Overlay / In-game phone
+        - TouchMe
+        - Website (trukari.com)
+        - VTC / Kariz / Freight Exchange
+        - Installer / Updates / Packaging
+        - Other
     validations:
       required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve? / Masalah apa yang diselesaikan?
+      description: Describe the need or the moment when the current app gets in your way. / Jelaskan kebutuhan atau saat aplikasi saat ini menghambatmu.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested solution / Usulan solusi
+      description: How should it work from the driver's point of view? / Bagaimana seharusnya cara kerjanya dari sudut pandang pengemudi?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / Alternatif yang dipertimbangkan
+      description: Optional: workarounds or other ways to solve it.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting / Sebelum mengirim
+      options:
+        - label: I searched existing issues and did not find the same request. / Saya sudah mencari dan tidak menemukan usulan yang sama.
+          required: true
+        - label: This request does not sell Kariz or add gameplay advantages for supporters. / Usulan ini tidak menjual Kariz atau menambah keuntungan bermain untuk pendukung.
+          required: true

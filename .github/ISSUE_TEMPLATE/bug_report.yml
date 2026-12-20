@@ -1,39 +1,77 @@
-name: Bug Report
-description: Report a problem with Trukari Companion, the game plugin, or the website.
+name: Bug report
+description: Report a problem with Trukari Companion, the game plugin, the overlay or the website. / Laporkan masalah pada Trukari.
+title: "[Bug] "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Trukari better. Do not include Steam tokens, session cookies, passwords or personal data.
+        Terima kasih sudah membantu. Jangan sertakan token Steam, cookie sesi, kata sandi, atau data pribadi.
   - type: dropdown
     id: component
     attributes:
-      label: Component
+      label: Component / Komponen
       options:
         - Companion App / Daemon
         - Game Plugin (ETS2 / ATS)
-        - Website (trukari.gg)
+        - Overlay / In-game phone
+        - TouchMe
         - Installer / Updater
+        - Website (trukari.com)
+        - VTC / Kariz / Freight Exchange
     validations:
       required: true
   - type: dropdown
     id: os
     attributes:
-      label: Operating System
+      label: Operating system / Sistem operasi
       options:
         - Windows 10 / 11
         - Linux (Native)
-        - Linux (Proton)
+        - Linux (Steam Proton)
+        - Other (mention below)
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Trukari Version
-      placeholder: "e.g. 0.1.0"
+      label: Trukari version / Versi Trukari
+      description: Shown in the app and on the releases page (e.g. 0.1.0).
+      placeholder: "0.1.0"
     validations:
       required: true
   - type: textarea
-    id: description
+    id: what
     attributes:
-      label: What happened?
-      description: Describe the issue and steps to reproduce.
+      label: What happened? / Apa yang terjadi?
+      description: Describe the problem and what you expected instead. / Jelaskan masalahnya dan apa yang kamu harapkan.
     validations:
       required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Langkah untuk mengulang
+      description: What were you doing in the game or app just before it happened?
+      placeholder: |
+        1. Start ETS2/ATS ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics / Diagnostik
+      description: "Optional: app/plugin versions, active tier, the text of any error dialog, or the output of `trukari-daemon status`. Never include tokens, passwords or cookies."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting / Sebelum mengirim
+      options:
+        - label: I searched existing issues and did not find the same bug. / Saya sudah mencari dan tidak menemukan laporan yang sama.
+          required: true
+        - label: I did not include tokens, passwords, cookies or personal data. / Saya tidak menyertakan token, kata sandi, cookie, atau data pribadi.
+          required: true
+        - label: This is not an account, VTC, moderation or job dispute (those go through https://trukari.com/support). / Ini bukan sengketa akun, VTC, moderasi, atau pekerjaan (gunakan https://trukari.com/support).
+          required: true

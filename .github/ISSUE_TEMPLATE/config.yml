@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Trukari Support (account, VTC, moderation, job disputes)
+    url: https://trukari.com/support
+    about: Use the Support page on the website for account, VTC, moderation and job disputes. There is no email support address.
+  - name: System status
+    url: https://trukari.com/status
+    about: Check whether the API, validation worker and website are operational.
+  - name: Frequently asked questions
+    url: https://trukari.com/faq
+    about: Answers about Kariz, VTCs, supporters and the free-forever promise.
+  - name: VTC API documentation
+    url: https://api.trukari.com/docs
+    about: Scopes, endpoints, rate limits and the Discord bot example for VTC API keys and webhooks.
